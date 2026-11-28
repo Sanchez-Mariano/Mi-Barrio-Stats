@@ -125,12 +125,13 @@ const ViewPoblacion = ({ isMobile, partidos }) => {
   const crecimiento = pct(tigre.poblacion, tigre.pob2010);
   const densidad = Math.round(tigre.poblacion / tigre.superficie);
 
-const historico = [
-  { año: "1991", poblacion: POBLACION_1991_2001["Tigre"]["1991"] },
-  { año: "2001", poblacion: POBLACION_1991_2001["Tigre"]["2001"] },
-  { año: "2010", poblacion: tigre.pob2010 },
-  { año: "2022", poblacion: tigre.poblacion },
-];
+
+  const historico = [
+    { año: 1991, poblacion: POBLACION_1991_2001["Tigre"]["1991"] },
+    { año: 2001, poblacion: POBLACION_1991_2001["Tigre"]["2001"] },
+    { año: 2010, poblacion: tigre.pob2010 },
+    { año: 2022, poblacion: tigre.poblacion },
+  ];
 
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: 32 }}>
@@ -148,7 +149,16 @@ const historico = [
           <ResponsiveContainer width="100%" height="100%">
             <LineChart data={historico}>
               <CartesianGrid strokeDasharray="3 3" stroke={LINE_SOFT} vertical={false} />
-              <XAxis dataKey="año" stroke={LINE} tick={{ fill: INK_SOFT, fontSize: 11 }} />
+              <XAxis
+                dataKey="año"
+                type="number"
+                scale="linear"
+                domain={[1991, 2022]}
+                ticks={[1991, 2001, 2010, 2022]}
+                padding={{ left: 12, right: 12 }}
+                stroke={LINE}
+                tick={{ fill: INK_SOFT, fontSize: 11 }}
+              />
               <YAxis stroke={LINE} tick={{ fill: INK_SOFT, fontSize: 11 }} tickFormatter={v => `${(v/1000).toFixed(0)}k`} width={38} />
               <Tooltip content={<CustomTooltip />} cursor={false} />
               <Line type="monotone" dataKey="poblacion" name="Población" stroke={RIVER} strokeWidth={3} dot={{ r: 5, fill: RIVER, strokeWidth: 0 }} />
