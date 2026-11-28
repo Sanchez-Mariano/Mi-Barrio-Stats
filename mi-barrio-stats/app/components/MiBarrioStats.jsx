@@ -16,9 +16,7 @@ import {
 const TIGRE = "Tigre";
 
 // ── PALETA · "atlas de río" ───────────────────────────────────────────────────
-// Papel cálido e tinta verde oscuro en vez del dashboard azul-neón habitual;
-// el ocre remite al agua barrosa del delta y al origen del nombre de Tigre
-// (los "tigres" —yaguaretés— que se cazaban en la zona).
+
 const PAPER       = "#EFE7D8";
 const PAPER_LOW   = "#E4DAC4"; // paneles levemente más oscuros que el fondo
 const INK         = "#16231F";
@@ -127,12 +125,12 @@ const ViewPoblacion = ({ isMobile, partidos }) => {
   const crecimiento = pct(tigre.poblacion, tigre.pob2010);
   const densidad = Math.round(tigre.poblacion / tigre.superficie);
 
-  // 2010 y 2022 salen de los datos del partido, así el gráfico nunca se contradice con las tarjetas
-  const historico = [
-    ...TIGRE_HISTORICO_PREVIO,
-    { año: "2010", poblacion: tigre.pob2010 },
-    { año: "2022", poblacion: tigre.poblacion },
-  ];
+const historico = [
+  { año: "1991", poblacion: POBLACION_1991_2001["Tigre"]["1991"] },
+  { año: "2001", poblacion: POBLACION_1991_2001["Tigre"]["2001"] },
+  { año: "2010", poblacion: tigre.pob2010 },
+  { año: "2022", poblacion: tigre.poblacion },
+];
 
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: 32 }}>
