@@ -4,9 +4,9 @@ import { useState, useEffect, useSyncExternalStore } from "react";
 import { getPartidos } from "../api-client";
 import {
   PARTIDOS_FALLBACK,
-  TIGRE_HISTORICO_PREVIO,
   TIGRE_VIVIENDAS,
-  CRECIMIENTO_NACIONAL,
+  CRECIMIENTO_PROVINCIAL,
+  POBLACION_1991_2001,
 } from "../data/partidos";
 import {
   BarChart, Bar, LineChart, Line, XAxis, YAxis, CartesianGrid,
