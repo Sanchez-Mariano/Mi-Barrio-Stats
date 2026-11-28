@@ -2,7 +2,7 @@
 
 Dashboard interactivo que visualiza datos sociodemográficos del Partido de Tigre y el GBA Norte, a partir del Censo Nacional de Población, Hogares y Viviendas 2022 (INDEC).
 
-- **Demo en vivo:** [mi-barrio-stats.vercel.app](https://mi-barrio-stats.vercel.app)
+- **Demo en vivo:** [mi-barrio-stats.vercel.app](https://mi-barrio-stats-neon.vercel.app/)
 - **API (backend):** [mi-barrio-stats-api](https://github.com/Sanchez-Mariano/mi-barrio-stats-api)
 
 > **Nota:** la API corre en el plan gratuito de Render y puede tardar entre 30 y 50 segundos en responder si estuvo inactiva. Mientras tanto el dashboard muestra datos locales de respaldo y un aviso en pantalla.
