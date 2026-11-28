@@ -18,14 +18,14 @@ const TIGRE = "Tigre";
 // ── PALETA · "atlas de río" ───────────────────────────────────────────────────
 
 const PAPER       = "#EFE7D8";
-const PAPER_LOW   = "#E4DAC4"; // paneles levemente más oscuros que el fondo
+const PAPER_LOW   = "#51605A"; // paneles levemente más oscuros que el fondo
 const INK         = "#16231F";
 const INK_SOFT    = "#51605A";
-const INK_FAINT   = "#8A9690";
+const INK_FAINT   = "#5A6862";
 const LINE        = "rgba(22,35,31,0.16)";
 const LINE_SOFT   = "rgba(22,35,31,0.09)";
 const RIVER       = "#2F6F62"; // acento principal — el río
-const OCHRE       = "#B5721F"; // acento secundario — el agua barrosa / "tigre"
+const OCHRE       = "#8F5A14"; // acento secundario — el agua barrosa / "tigre"
 const BRICK       = "#8C3B2A"; // caídas / contraste
 const SAGE        = "#7E9686";
 const BAR_COLORS  = ["#2F6F62", "#B5721F", "#4D6A86", "#8C3B2A", "#7E9686", "#C79A3E", "#5C7A6E", "#946A46", "#3F5E72"];
@@ -137,7 +137,7 @@ const historico = [
 
       <StatStrip items={[
         { label: "Población total",       value: fmt(tigre.poblacion),       sub: "Censo 2022, datos definitivos", color: RIVER },
-        { label: "Crecimiento 2010–2022", value: fmtPct(crecimiento),        sub: `Media nacional: ${fmtPct(CRECIMIENTO_NACIONAL)}` },
+        { label: "Crecimiento 2010–2022", value: fmtPct(crecimiento),        sub: `Media provincial: ${fmtPct(CRECIMIENTO_PROVINCIAL)}` },
         { label: "Densidad",              value: `${fmt(densidad)} hab/km²`, sub: `Superficie: ${tigre.superficie} km²` },
         { label: "Viviendas particulares", value: fmt(tigre.viviendas),      sub: "Fuente: INDEC, Censo 2022", color: OCHRE },
       ]} />

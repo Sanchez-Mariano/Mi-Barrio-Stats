@@ -37,6 +37,6 @@ export const TIGRE_VIVIENDAS = [
   { tipo: "Otro",         valor: 1.8,  color: "#8FA68F" },
 ];
 
-// Crecimiento nacional 2010–2022: 46.044.703 / 40.117.096 − 1 ≈ +14,8 %
-// TODO: verificar contra la publicación oficial de INDEC.
-export const CRECIMIENTO_NACIONAL = 14.8;
+// Fuente: INDEC. Censo 2022, Cuadro 1.2 (Provincia de Buenos Aires).
+// Población 2010: 15.625.084 → Población 2022: 17.523.996
+export const CRECIMIENTO_PROVINCIAL = 12.2;

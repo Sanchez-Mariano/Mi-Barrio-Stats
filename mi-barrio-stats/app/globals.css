@@ -3,17 +3,17 @@
 :root {
   --background: #efe7d8;
   --foreground: #16231f;
+  --font-display: Georgia, "Times New Roman", serif;
+  --font-sans: "Segoe UI", system-ui, -apple-system, sans-serif;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-display: var(--font-display);
-  --font-sans: var(--font-sans);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-sans), "Segoe UI", Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
 }
